@@ -332,7 +332,7 @@ const RecentlyViewed = ({ product }) => {
         </Swiper>
 
         {/* Custom Navigation Buttons */}
-        <div className="swiper-button-prev-recent hidden lg:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg items-center justify-center cursor-pointer hover:bg-green-600 hover:text-white transition-all duration-300">
+        <div className="swiper-button-prev-recent hidden lg:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full  items-center justify-center cursor-pointer hover:bg-[#743c20] hover:text-white transition-all duration-300">
           <svg
             className="w-5 h-5"
             fill="none"
@@ -347,7 +347,7 @@ const RecentlyViewed = ({ product }) => {
             />
           </svg>
         </div>
-        <div className="swiper-button-next-recent hidden lg:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg items-center justify-center cursor-pointer hover:bg-green-600 hover:text-white transition-all duration-300">
+        <div className="swiper-button-next-recent hidden lg:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full  items-center justify-center cursor-pointer hover:bg-[#743c20] hover:text-white transition-all duration-300">
           <svg
             className="w-5 h-5"
             fill="none"

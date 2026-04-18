@@ -103,7 +103,7 @@ const NewArrivals = () => {
   if (newArrivals.length === 0) return null;
 
   return (
-    <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-16 py-8 sm:py-12">
+    <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-16 py-8 sm:py-12" id="arrivals">
       
       {/* Section Header */}
       <div className="relative mb-8 sm:mb-10">
@@ -312,13 +312,38 @@ const NewArrivals = () => {
         </Swiper>
   
         {/* NAVIGATION */}
-        <div className="swiper-button-prev-new hidden lg:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg items-center justify-center cursor-pointer">
-          ←
-        </div>
-  
-        <div className="swiper-button-next-new hidden lg:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg items-center justify-center cursor-pointer">
-          →
-        </div>
+       {/* Custom Navigation Buttons */}
+<div className="swiper-button-prev-new hidden lg:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg items-center justify-center cursor-pointer hover:bg-[#743c20] hover:text-white transition-all duration-300">
+  <svg
+    className="w-5 h-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24"
+  >
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={2}
+      d="M15 19l-7-7 7-7"
+    />
+  </svg>
+</div>
+
+<div className="swiper-button-next-new hidden lg:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg items-center justify-center cursor-pointer hover:bg-[#743c20] hover:text-white transition-all duration-300">
+  <svg
+    className="w-5 h-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24"
+  >
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={2}
+      d="M9 5l7 7-7 7"
+    />
+  </svg>
+</div>
   
         <div className="swiper-pagination-new flex justify-center mt-6 lg:hidden"></div>
       </div>

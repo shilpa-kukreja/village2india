@@ -79,7 +79,7 @@ function WhyChoose() {
 
       {/* Background Decorative Elements */}
       <div className="absolute left-0 top-1/4 w-72 h-72 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse"></div>
-      <div className="absolute right-0 bottom-1/4 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse delay-1000"></div>
+      <div className="absolute right-0 bottom-1/4 w-72 h-72  rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse delay-1000"></div>
     </section>
   );
 }

@@ -290,7 +290,7 @@ const CategoryShowcase = () => {
   }
 
   return (
-    <section className="container mx-auto px-2 ">
+    <section className="container mx-auto px-2" id="category">
       {/* Section Heading */}
       <div className="text-center sm:mb-10 mb-5">
         <h2 className="sm:text-5xl text-2xl font-bold text-center sm:mb-6 mb-4 uppercase text-black">
@@ -467,10 +467,10 @@ const CategoryShowcase = () => {
       )}
 
       {activeProducts.length > 0 && (
-        <div className="sm:mt-8 mt-4 text-center ">
+        <div className="sm:mt-8 mt-4 text-center p-2  ">
           <Link
             href="/all-products"
-            className="inline-flex items-center  text-sm font-medium text-[#a0603f] hover:text-[#aa542a] transition"
+            className="inline-flex items-center rounded-md px-3 py-2 bg-[#a0603f] text-md font-medium text-white hover:text-[#aa542a] transition"
           >
             View all
             <svg
